@@ -7,21 +7,7 @@ description: Create new agent skills with proper structure, progressive disclosu
 
 ## Process
 
-1. **Gather requirements** - ask user about:
-   - What task/domain does the skill cover?
-   - What specific use cases should it handle?
-   - Does it need executable scripts or just instructions?
-   - Any reference materials to include?
-
-2. **Draft the skill** - create:
-   - SKILL.md with concise instructions
-   - Additional reference files if content exceeds 500 lines
-   - Utility scripts if deterministic operations needed
-
-3. **Review with user** - present draft and ask:
-   - Does this cover your use cases?
-   - Anything missing or unclear?
-   - Should any section be more/less detailed?
+Identify the trigger, exclusions, input, output and permissions from the request. Clarify material gaps. Keep the entry point concise, link detailed guidance and add scripts only for deterministic work. Check representative positive and negative requests. Return the completed skill unless the user requested a draft review.
 
 ## Skill Structure
 

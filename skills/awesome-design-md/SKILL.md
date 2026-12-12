@@ -42,7 +42,7 @@ awesome-design-md/
 
 ## Workflow
 
-1. Ask the user which brand style they want
+1. Use the requested brand. Ask only when a brand reference is necessary and still ambiguous.
 2. Read the corresponding `DESIGN.md` (e.g., `stripe/DESIGN.md`)
 3. Apply the exact hex colors, font settings, spacing, and component styles from the file
 4. Follow the "Do's and Don'ts" section to avoid anti-patterns
